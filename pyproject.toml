@@ -1,0 +1,11 @@
+[project]
+name = "czech-llm"
+version = "0.1.0"
+description = "Grammar-grounded Czech LLM foundation — CPU-only local stage"
+requires-python = ">=3.11"
+dependencies = [
+    "tokenizers>=0.20",
+]
+
+[tool.uv]
+package = false

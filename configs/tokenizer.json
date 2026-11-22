@@ -1,0 +1,18 @@
+{
+  "model": "BPE",
+  "vocab_size": 4096,
+  "production_vocab_size": 32000,
+  "vocab_size_note": "4096 is for the smoke test on the synthetic set only. Raise to 32000 once a full Czech corpus is mounted.",
+  "normalization": "NFC",
+  "lowercase": false,
+  "pre_tokenizer": "ByteLevel",
+  "post_processor": "ByteLevel",
+  "decoder": "ByteLevel",
+  "atomic_chars": ["ř", "ů", "ě", "č", "š", "ž", "ď", "ť", "ň"],
+  "special_tokens": [
+    "<pad>", "<unk>", "<bos>", "<eos>",
+    "<restoring-diacritics>", "<complete-paradigm>",
+    "<check-agreement>", "<choose-aspect>"
+  ],
+  "rationale": "NFC keeps diacritics as single codepoints; ByteLevel gives byte fallback; all atomic_chars round-trip, and ř/ů/ě are asserted as single tokens (ť is rare and BPE leaves it as two byte tokens)."
+}

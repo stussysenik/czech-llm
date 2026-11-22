@@ -1,0 +1,132 @@
+{"task": "diacritic", "prompt": "Doplň diakritiku: „kúň“", "completion": "kůň", "source": "rule"}
+{"task": "diacritic", "prompt": "Doplň diakritiku: „ůhel“", "completion": "úhel", "source": "rule"}
+{"task": "diacritic", "prompt": "Doplň diakritiku: „pet“", "completion": "pět", "source": "rule"}
+{"task": "diacritic", "prompt": "Doplň diakritiku: „mesto“", "completion": "město", "source": "rule"}
+{"task": "diacritic", "prompt": "Doplň diakritiku: „deti“", "completion": "děti", "source": "rule"}
+{"task": "diacritic", "prompt": "Doplň diakritiku: „reka“", "completion": "řeka", "source": "rule"}
+{"task": "diacritic", "prompt": "Doplň diakritiku: „cýtit“", "completion": "cítit", "source": "rule"}
+{"task": "diacritic", "prompt": "Doplň diakritiku: „býlý“", "completion": "bílý", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ singuláru slova „dům“:", "completion": "dům", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv singuláru slova „dům“:", "completion": "domu", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ singuláru slova „dům“:", "completion": "domu", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ singuláru slova „dům“:", "completion": "dům", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ singuláru slova „dům“:", "completion": "dome", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ singuláru slova „dům“:", "completion": "domě", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál singuláru slova „dům“:", "completion": "domem", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ plurálu slova „dům“:", "completion": "domy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv plurálu slova „dům“:", "completion": "domů", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ plurálu slova „dům“:", "completion": "domům", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ plurálu slova „dům“:", "completion": "domy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ plurálu slova „dům“:", "completion": "domy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ plurálu slova „dům“:", "completion": "domech", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál plurálu slova „dům“:", "completion": "domy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ singuláru slova „pes“:", "completion": "pes", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv singuláru slova „pes“:", "completion": "psa", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ singuláru slova „pes“:", "completion": "psovi", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ singuláru slova „pes“:", "completion": "psa", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ singuláru slova „pes“:", "completion": "pse", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ singuláru slova „pes“:", "completion": "psovi", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál singuláru slova „pes“:", "completion": "psem", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ plurálu slova „pes“:", "completion": "psi", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv plurálu slova „pes“:", "completion": "psů", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ plurálu slova „pes“:", "completion": "psům", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ plurálu slova „pes“:", "completion": "psy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ plurálu slova „pes“:", "completion": "psi", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ plurálu slova „pes“:", "completion": "psech", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál plurálu slova „pes“:", "completion": "psy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ singuláru slova „kůň“:", "completion": "kůň", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv singuláru slova „kůň“:", "completion": "koně", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ singuláru slova „kůň“:", "completion": "koni", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ singuláru slova „kůň“:", "completion": "koně", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ singuláru slova „kůň“:", "completion": "kůň", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ singuláru slova „kůň“:", "completion": "koni", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál singuláru slova „kůň“:", "completion": "koněm", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ plurálu slova „kůň“:", "completion": "koně", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv plurálu slova „kůň“:", "completion": "koní", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ plurálu slova „kůň“:", "completion": "koním", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ plurálu slova „kůň“:", "completion": "koně", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ plurálu slova „kůň“:", "completion": "koně", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ plurálu slova „kůň“:", "completion": "koních", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál plurálu slova „kůň“:", "completion": "koni", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ singuláru slova „žena“:", "completion": "žena", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv singuláru slova „žena“:", "completion": "ženy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ singuláru slova „žena“:", "completion": "ženě", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ singuláru slova „žena“:", "completion": "ženu", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ singuláru slova „žena“:", "completion": "ženo", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ singuláru slova „žena“:", "completion": "ženě", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál singuláru slova „žena“:", "completion": "ženou", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ plurálu slova „žena“:", "completion": "ženy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv plurálu slova „žena“:", "completion": "žen", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ plurálu slova „žena“:", "completion": "ženám", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ plurálu slova „žena“:", "completion": "ženy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ plurálu slova „žena“:", "completion": "ženy", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ plurálu slova „žena“:", "completion": "ženách", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál plurálu slova „žena“:", "completion": "ženami", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ singuláru slova „město“:", "completion": "město", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv singuláru slova „město“:", "completion": "města", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ singuláru slova „město“:", "completion": "městu", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ singuláru slova „město“:", "completion": "město", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ singuláru slova „město“:", "completion": "město", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ singuláru slova „město“:", "completion": "městě", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál singuláru slova „město“:", "completion": "městem", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď nominativ plurálu slova „město“:", "completion": "města", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď genitiv plurálu slova „město“:", "completion": "měst", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď dativ plurálu slova „město“:", "completion": "městům", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď akuzativ plurálu slova „město“:", "completion": "města", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď vokativ plurálu slova „město“:", "completion": "města", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď lokativ plurálu slova „město“:", "completion": "městech", "source": "rule"}
+{"task": "noun-paradigm", "prompt": "Uveď instrumentál plurálu slova „město“:", "completion": "městy", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba singuláru přítomného času slovesa „být“:", "completion": "jsem", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba singuláru přítomného času slovesa „být“:", "completion": "jsi", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba singuláru přítomného času slovesa „být“:", "completion": "je", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba plurálu přítomného času slovesa „být“:", "completion": "jsme", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba plurálu přítomného času slovesa „být“:", "completion": "jste", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba plurálu přítomného času slovesa „být“:", "completion": "jsou", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba singuláru přítomného času slovesa „dělat“:", "completion": "dělám", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba singuláru přítomného času slovesa „dělat“:", "completion": "děláš", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba singuláru přítomného času slovesa „dělat“:", "completion": "dělá", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba plurálu přítomného času slovesa „dělat“:", "completion": "děláme", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba plurálu přítomného času slovesa „dělat“:", "completion": "děláte", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba plurálu přítomného času slovesa „dělat“:", "completion": "dělají", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba singuláru přítomného času slovesa „udělat“:", "completion": "udělám", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba singuláru přítomného času slovesa „udělat“:", "completion": "uděláš", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba singuláru přítomného času slovesa „udělat“:", "completion": "udělá", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba plurálu přítomného času slovesa „udělat“:", "completion": "uděláme", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba plurálu přítomného času slovesa „udělat“:", "completion": "uděláte", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba plurálu přítomného času slovesa „udělat“:", "completion": "udělají", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba singuláru přítomného času slovesa „číst“:", "completion": "čtu", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba singuláru přítomného času slovesa „číst“:", "completion": "čteš", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba singuláru přítomného času slovesa „číst“:", "completion": "čte", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba plurálu přítomného času slovesa „číst“:", "completion": "čteme", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba plurálu přítomného času slovesa „číst“:", "completion": "čtete", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba plurálu přítomného času slovesa „číst“:", "completion": "čtou", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba singuláru přítomného času slovesa „pít“:", "completion": "piji", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba singuláru přítomného času slovesa „pít“:", "completion": "piješ", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba singuláru přítomného času slovesa „pít“:", "completion": "pije", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba plurálu přítomného času slovesa „pít“:", "completion": "pijeme", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba plurálu přítomného času slovesa „pít“:", "completion": "pijete", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba plurálu přítomného času slovesa „pít“:", "completion": "pijí", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba singuláru přítomného času slovesa „psát“:", "completion": "píšu", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba singuláru přítomného času slovesa „psát“:", "completion": "píšeš", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba singuláru přítomného času slovesa „psát“:", "completion": "píše", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba plurálu přítomného času slovesa „psát“:", "completion": "píšeme", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba plurálu přítomného času slovesa „psát“:", "completion": "píšete", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba plurálu přítomného času slovesa „psát“:", "completion": "píšou", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba singuláru přítomného času slovesa „napsat“:", "completion": "napíšu", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba singuláru přítomného času slovesa „napsat“:", "completion": "napíšeš", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba singuláru přítomného času slovesa „napsat“:", "completion": "napíše", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 1. osoba plurálu přítomného času slovesa „napsat“:", "completion": "napíšeme", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 2. osoba plurálu přítomného času slovesa „napsat“:", "completion": "napíšete", "source": "rule"}
+{"task": "verb-paradigm", "prompt": "Uveď 3. osoba plurálu přítomného času slovesa „napsat“:", "completion": "napíšou", "source": "rule"}
+{"task": "aspect", "prompt": "Vyber správné sloveso: „Každý den ___ knihu.“ (dělat / udělat)", "completion": "dělám", "source": "rule"}
+{"task": "aspect", "prompt": "Vyber správné sloveso: „Každý den ___ knihu.“ (psát / napsat)", "completion": "píšu", "source": "rule"}
+{"task": "aspect", "prompt": "Vyber správné sloveso: „Každý den ___ knihu.“ (číst / přečíst)", "completion": "čtu", "source": "rule"}
+{"task": "agreement", "prompt": "Oprav shodu: „dobrý žena“", "completion": "dobrá žena", "source": "rule"}
+{"task": "agreement", "prompt": "Oprav shodu: „dobrý město“", "completion": "dobré město", "source": "rule"}
+{"task": "agreement", "prompt": "Oprav shodu: „dobrý psi“", "completion": "dobří psi", "source": "rule"}
+{"task": "valency", "prompt": "Uveď větu: „pomáhat“ + „dat“", "completion": "Pomáhám kamarádovi.", "source": "rule"}
+{"task": "valency", "prompt": "Uveď větu: „dát“ + „acc+dat“", "completion": "Dávám knihu kamarádovi.", "source": "rule"}
+{"task": "valency", "prompt": "Uveď větu: „číst“ + „acc“", "completion": "Čtu knihu.", "source": "rule"}
+{"task": "valency", "prompt": "Uveď větu: „zajímat se“ + „o+acc“", "completion": "Zajímám se o historii.", "source": "rule"}
+{"task": "valency", "prompt": "Uveď větu: „spoléhat se“ + „na+acc“", "completion": "Spoléhám se na tebe.", "source": "rule"}
+{"task": "valency", "prompt": "Uveď větu: „děkovat“ + „dat“", "completion": "Děkuji učiteli.", "source": "rule"}
